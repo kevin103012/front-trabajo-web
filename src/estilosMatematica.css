@@ -1,0 +1,238 @@
+/* src/App.css */
+
+/* --- Configuración General y Variables de Color --- */
+:root {
+  --bg-color: #E6D9D9;
+  --panel-border-color: #A92828;
+  --panel-bg-color: #D9C7C7;
+  --instructions-bg-color: #A92828;
+  --text-color-light: #FFFFFF;
+  --text-color-dark: #333333;
+  --color-attempts: #00B2F6;
+  --color-correct: #FFBF00;
+  --color-precision: #7ED957;
+  --btn-read-border: #A0A0A0;
+  --btn-reset-bg: #808080;
+  --btn-complete-bg: #4CAF50;
+  --font-family: 'Arial', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color-dark);
+}
+
+/* --- Contenedor Principal y Layout --- */
+.app-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-header {
+  margin-bottom: 2rem;
+  color: var(--panel-border-color);
+}
+
+.app-header .back-link {
+  text-decoration: none;
+  color: var(--text-color-dark);
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.app-header p {
+  margin: 0.2rem 0 0;
+  font-size: 1rem;
+}
+
+.main-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.left-panel, .right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.left-panel {
+  flex: 2; /* Ocupa más espacio */
+}
+
+.right-panel {
+  flex: 1; /* Ocupa menos espacio */
+}
+
+.card {
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Componente: TrainingCamera --- */
+.training-camera {
+  background-color: var(--panel-bg-color);
+  border: 3px solid var(--panel-border-color);
+}
+
+.training-camera .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--panel-border-color);
+  margin-bottom: 1rem;
+}
+
+.training-camera h2, .instructions h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.camera-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.camera-view {
+  background-color: #000;
+  border-radius: 15px;
+  height: 250px;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  display: flex;
+}
+
+.scan-indicator {
+  background-color: #0F5132;
+  color: #7ED957;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  height: fit-content;
+}
+
+.scan-indicator span {
+  width: 12px;
+  height: 12px;
+  background-color: #7ED957;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(126, 217, 87, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(126, 217, 87, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(126, 217, 87, 0); }
+}
+
+
+.usage-instructions h3 {
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+.usage-instructions ul {
+  padding-left: 1.2rem;
+  margin: 0;
+  font-size: 0.8rem;
+  list-style-type: '• ';
+}
+
+/* --- Componente: Instructions --- */
+.instructions {
+  background-color: var(--instructions-bg-color);
+  color: var(--text-color-light);
+}
+
+.instructions ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.instructions li {
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.instructions-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* --- Componente: StatsDisplay --- */
+.stats-container {
+  display: flex;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.stat-box {
+  flex: 1;
+  padding: 1.5rem;
+  border-radius: 15px;
+  color: var(--text-color-dark);
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1rem;
+}
+
+.attempts { background-color: var(--color-attempts); }
+.correct { background-color: var(--color-correct); }
+.precision { background-color: var(--color-precision); }
+
+/* --- Componente: ActionButtons --- */
+.actions-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-read {
+  background-color: var(--text-color-light);
+  border: 2px solid var(--btn-read-border);
+  color: var(--text-color-dark);
+}
+
+.btn-reset {
+  background-color: var(--btn-reset-bg);
+  color: var(--text-color-light);
+}
+
+.btn-complete {
+  background-color: var(--btn-complete-bg);
+  color: var(--text-color-light);
+}

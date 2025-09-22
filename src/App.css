@@ -1,28 +1,139 @@
+body {
+  background-color: #ddcccc;
+  min-height: 100%;
+}
+
 .App {
+  
+  background-color: #ddcccc;
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+
+
+
+.m-progreso-container {
   text-align: center;
+  font-size: 14px;
+  border-radius: 15px;
+  font-weight: 700;
+  margin: 0 5%;
+  box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+-webkit-box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+-moz-box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+padding: 7px 3px 9px 3px;
+}
+.azul {
+  background-color: #c2e9ff;
+  padding:  10px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 5px solid #87b8f9;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.rosa {
+  background-color: #ffc2c2;
+  padding:  10px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 5px solid #d6a1a1;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.amarillo {
+  background-color: #fff3c2;
+  padding:  10px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 5px solid #ffbd59 ;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.verde {
+  background-color: #b2cfa6;
+  padding:  10px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 5px solid #7ed957;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.nav-container {
+  background-color: #9b1717;
+  width: 100%;
+  height: 100px;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  
 }
+
+.img-logo {
+  width: 100px;
+  margin-left: 120px;  
+}
+
+.SI-frase {
+  color: #ffffff;
+
+}
+.m-progreso-container h2
+{
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.texto-header {
+  display: flex;
+  margin-left: 10px;
+  flex-direction: column;
+  justify-content: center;
+}
+.texto-header p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+.texto-header h1 {
+  margin: 0;
+  font-size: 50px;
+  letter-spacing: 1px;
+}
+
+.presentacion-container {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  
+  padding:0 25%;
+  margin-bottom: 60px;
+}
+
+.presentacion-container h2 {
+  font-size: 34px;
+  margin-bottom: 0;
+  margin-top: 40px;
+}
+.presentacion-container p {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+
+
+
+
+
+
+
 
 .App-link {
   color: #61dafb;
@@ -35,4 +146,195 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+
+/* estilos para la seccion de logros */
+
+.m-logros-container {
+  text-align: center;
+  font-size: 16px;
+  border-radius: 15px;
+  font-weight: 700;
+  margin: 0 5% 200px 5%;
+  box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+-webkit-box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+-moz-box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+padding: 7px 3px 9px 3px;
+
+}
+
+.logro-card {
+  padding: 10px;
+}
+
+.LogroAbecedario {
+  width: 260px;
+  height: 240px;
+  background-color: #ffc099;
+  border: 5px solid #ff751f;
+  border-radius: 10px;
+  font-family: sans-serif;
+  font-size: 17px;
+ 
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.LogroMatematica {
+  width: 260px;
+  height: 240px;
+  background-color: #ffc099;
+  border: 5px solid #ff751f;
+  border-radius: 10px;
+  font-family: sans-serif;
+  font-size: 17px;
+  
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.LogroRacha {
+  width: 260px;
+  height: 240px;
+  background-color: #ffc099;
+  border: 5px solid #ff751f;
+  border-radius: 10px;
+  font-family: sans-serif;
+  font-size: 17px;
+
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+
+
+/* estilos para la seccion de metodos */
+
+
+.m-metodos-container {
+  text-align: center;
+  font-size: 16px;
+  border-radius: 15px;
+  font-weight: 700;
+  margin: 0 5%;
+  box-shadow: 0px 0px 1px 0px rgba(224,0,0,1);
+  margin: 150px 5%;
+}
+.metodo-card img {
+  margin-top: 15px;
+}
+.metodo-card {
+  margin-bottom: 10px;
+  border-radius: 25px;
+  font-family: sans-serif;
+  font-size: 17px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  width: 240px;
+  height: 230px;
+}
+
+.abecedario-card {
+  background-color: #c2e9ff;
+  border: 5px solid #87b8f9;
+}
+
+.palabras-card {
+  background-color: #ffc2c2;
+  border: 5px solid #d6a1a1;
+}
+
+.matematica-card {
+  background-color: #fff3c2;
+  border: 5px solid #ffbd59 ;
+}
+
+.entrenar-card {
+  background-color: #b2cfa6;
+  border: 5px solid #7ed957;
+}
+
+.abecedario-card button {
+  border: none;
+  color: rgb(16, 16, 151);
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background-color: #9ac5e2;
+  border-radius: 15px;
+  padding: 8px 15px;
+  box-shadow: 0px 0px 4px 0px rgba(0,10,255,1);
+-webkit-box-shadow: 0px 0px 4px 0px rgba(0,10,255,1);
+-moz-box-shadow: 0px 0px 4px 0px rgba(0,10,255,1);
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s,ease 0.3s;
+}
+.abecedario-card button:hover {
+  background-color: #5aa0e6;
+  color: white;
+  transform: scale(1.1);
+}
+
+.palabras-card button {
+  border: none;
+  color: rgb(94, 12, 12);
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background-color: #eeb2b2;
+  border-radius: 15px;
+  padding: 8px 15px;
+  box-shadow: 0px 0px 4px 0px rgba(255,0,0,1);
+-webkit-box-shadow: 0px 0px 4px 0px rgba(255,0,0,1);
+-moz-box-shadow: 0px 0px 4px 0px rgba(255,0,0,1);
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s,ease 0.3s;
+}
+.palabras-card button:hover {
+  background-color: #9e3434;
+  color: white;
+  transform: scale(1.1);
+}
+
+.matematica-card button {
+  border: none;
+  color: rgb(92, 90, 3);
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background-color: #ececb9;
+  border-radius: 15px;
+  padding: 8px 15px;
+ box-shadow: 0px 0px 4px 0px rgba(89,86,0,1);
+-webkit-box-shadow: 0px 0px 4px 0px rgba(89,86,0,1);
+-moz-box-shadow: 0px 0px 4px 0px rgba(89,86,0,1);
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s,ease 0.3s;
+}
+.matematica-card button:hover {
+  background-color: #8b8904;
+  color: white;
+  transform: scale(1.1);
+}
+
+.entrenar-card button {
+  border: none;
+  color: rgb(1, 59, 9);
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  background-color: #b9d4b8;
+  border-radius: 15px;
+  padding: 8px 15px;
+ box-shadow: 0px 0px 4px 0px rgba(24,99,0,1);
+-webkit-box-shadow: 0px 0px 4px 0px rgba(24,99,0,1);
+-moz-box-shadow: 0px 0px 4px 0px rgba(24,99,0,1);
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s,ease 0.3s;
+}
+.entrenar-card button:hover {
+  background-color: #0a4b08;
+  color: white;
+  transform: scale(1.1);
 }

@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+/* Estilos generales y fondo */
+body {
+  background-color: #ddcccc;
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Encabezado "Volver al menú" */
+.header-bar {
+  background-color: #9b1717;
+  color: white;
+  padding: 10px 15px; /* Reducción del padding */
+  border-radius: 10px;
+  font-size: 0.9em; /* Reducción del tamaño de la fuente */
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.9em; /* Reducción del tamaño de la fuente */
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+}
+
+.back-button span {
+  font-weight: bold;
+}
+
+.back-button span:first-child {
+  margin-right: 8px; /* Reducción del margen */
+  font-size: 1.2em; /* Reducción del tamaño de la flecha */
+  line-height: 1;
+}
+
+/* Contenedor principal de las "cartillas" */
+.main-content {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Estilos de las "cartillas" */
+.card {
+  background-color: #9b1717;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.camera-card {
+  flex: 2;
+  min-width: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.detection-card {
+  flex: 1;
+  min-width: 350px;
+}
+
+/* Nuevo contenedor para la cámara y los botones */
+.camera-content-wrapper {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+/* Sección de la cámara */
+.camera-section {
+  flex: 2;
+}
+
+.camera-feed-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: black;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.status-indicator {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.dot {
+  width: 15px;
+  height: 15px;
+  background-color: limegreen;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.camera-feed {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Estilos de los botones */
+.buttons-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.btn {
+  padding: 15px;
+  border-width: 3px;
+  border-style: solid;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.select-btn {
+  background-color: #87b8f9;
+  color: #004aad;
+  border-color: #004aad;
+}
+
+.activate-btn {
+  background-color: #d1edc5;
+  color: #387d1b;
+  border-color: #387d1b;
+}
+
+.stop-btn {
+  background-color: #f6b8b8;
+  color: #861313;
+  border-color: #861313;
+}
+
+/* Estilos de las instrucciones */
+.instructions-section {
+  background-color: #d6a1a1;
+  padding: 20px;
+  border-radius: 15px;
+  color: #861313;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.instructions-section h3 {
+  margin-top: 0;
+  font-size: 1.2em;
+}
+
+.instructions-section ul {
+  padding-left: 20px;
+  margin: 0;
+  list-style: disc;
+}
+
+.instructions-section ul li {
+  margin-bottom: 10px;
+}
+
+/* Sección de detección de palabras */
+.detection-section-word {
+  background-color: #9b1717;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.detection-section-word h3 {
+  color: white;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.detected-word-box {
+  background-color: #809663;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.detected-word {
+  height: 100px;
+}
+
+.accuracy-box {
+  background-color: #809663;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.accuracy {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+  padding: 10px;
+}
+
+/* Historial de palabras */
+.history-section {
+  background-color: #9b1717;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+}
+
+.history-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.history-display {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+  font-size: 2em;
+  font-weight: bold;
+  letter-spacing: 5px;
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  color: #555;
+}
+
+.clear-btn {
+  background-color: #9d3131;
+  color: white;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: transform 0.2s ease-in-out;
+}
+
+.clear-btn:hover {
+  transform: scale(1.05);
+}
